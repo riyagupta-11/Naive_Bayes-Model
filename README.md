@@ -49,3 +49,7 @@ The Gaussian Naive Bayes model achieved the following results:
 |---|---:|---:|
 | Non-survived (0) | 91 | 19 |
 | Survived (1) | 24 | 45 |
+
+**Conclusion**
+The project demonstrates the application of Gaussian Naive Bayes for binary classification of Titanic passenger survival. The model achieved reasonable classification performance using demographic and passenger-related features.
+It also provides practical experience in data preprocessing, categorical encoding, missing-value imputation, probabilistic classification, and model evaluation.
